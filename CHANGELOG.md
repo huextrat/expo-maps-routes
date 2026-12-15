@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.16](https://github.com/huextrat/expo-maps-routes/compare/v1.0.15...v1.0.16) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency react-native to v0.89.1 ([#156](https://github.com/huextrat/expo-maps-routes/issues/156)) ([8db3312](https://github.com/huextrat/expo-maps-routes/commit/8db33124b44dd2b7262b5a5cd6ada00aaeb36395))
+
 ## [1.0.15](https://github.com/huextrat/expo-maps-routes/compare/v1.0.14...v1.0.15) (2026-12-12)
 
 
