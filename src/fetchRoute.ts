@@ -1,15 +1,15 @@
-import type { AppleMapsPolyline } from "expo-maps/build/apple/AppleMaps.types";
 import type { GooglePolylineRoute } from "./types/GoogleApi";
 import type {
   RouteRequestOptions,
+  AppleMapsPolyline,
   AppleMapsRouteResult,
+  GoogleMapsPolyline,
   GoogleMapsRouteResult,
 } from "./types/RouteOptions";
 import { decodeRoutesPolyline } from "./utils/decoder";
 import { formatDuration } from "./utils/formatDuration";
 import { generateFieldMask } from "./utils/generateFieldMask";
 import type { Coordinates } from "expo-maps";
-import { GoogleMapsPolyline } from "expo-maps/build/google/GoogleMaps.types";
 
 const API_ENDPOINT = "https://routes.googleapis.com/directions/v2:computeRoutes";
 const DEFAULT_TRAVEL_MODE = "WALK";
