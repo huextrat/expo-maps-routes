@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.17](https://github.com/huextrat/expo-maps-routes/compare/v1.0.16...v1.0.17) (2026-12-21)
+
+### Bug Fixes
+
+* **types:** publish polyline types that resolve with expo-maps 58 ([#161](https://github.com/huextrat/expo-maps-routes/issues/161)) ([b59a88d](https://github.com/huextrat/expo-maps-routes/commit/b59a88d72370a8abf73b08906943cf5e1348698b)), closes [#157](https://github.com/huextrat/expo-maps-routes/issues/157)
+
 ## [1.0.16](https://github.com/huextrat/expo-maps-routes/compare/v1.0.15...v1.0.16) (2026-12-15)
 
 
