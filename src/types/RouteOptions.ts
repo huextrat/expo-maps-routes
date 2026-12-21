@@ -1,8 +1,13 @@
 import type { TravelMode } from "./TravelMode";
 import type { ComputeRoutesRequestBody, RouteModifiers } from "./GoogleApi";
-import type { Coordinates } from "expo-maps";
-import type { AppleMapsPolyline } from "expo-maps/build/apple/AppleMaps.types";
-import type { GoogleMapsPolyline } from "expo-maps/build/google/GoogleMaps.types";
+import type { AppleMaps, Coordinates, GoogleMaps } from "expo-maps";
+
+// expo-maps only exposes its package root (it declares `exports` since SDK 58), and the
+// polyline types are not exported from there: derive them from the map view props.
+/** A polyline accepted by expo-maps `AppleMaps.View`. */
+export type AppleMapsPolyline = NonNullable<AppleMaps.MapProps["polylines"]>[number];
+/** A polyline accepted by expo-maps `GoogleMaps.View`. */
+export type GoogleMapsPolyline = NonNullable<GoogleMaps.MapProps["polylines"]>[number];
 
 /**
  * Options for fetching a route from Google Routes API.
